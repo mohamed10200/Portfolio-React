@@ -1,0 +1,85 @@
+.curved-loop-jacket {
+  min-height: auto;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  width: 100%;
+  padding: 10px 0;
+  overflow: hidden;
+}
+
+.curved-loop-track {
+  display: inline-flex;
+  align-items: center;
+  will-change: transform;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.curved-loop-seq {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+  gap: 22px;
+  padding-right: 22px;
+  font-size: clamp(18px, 2.2vw, 28px);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.curved-loop-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.curved-loop-img {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.curved-loop-img--invert {
+  filter: brightness(0) invert(1);
+}
+
+.curved-loop-sep {
+  font-size: 0.85em;
+  line-height: 1;
+}
+
+.curved-loop-svg {
+  color: rgba(245, 239, 255, 0.24);
+  width: 100%;
+  max-height: 110px;
+  aspect-ratio: 100 / 9;
+  overflow: visible;
+  display: block;
+  fill: currentColor;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  user-select: none;
+  text-transform: uppercase;
+  line-height: 1;
+}
+
+@media (max-width: 860px) {
+  .curved-loop-seq {
+    gap: 16px;
+    padding-right: 16px;
+    font-size: 16px;
+  }
+
+  .curved-loop-img {
+    width: 22px;
+    height: 22px;
+  }
+
+  .curved-loop-svg {
+    max-height: 72px;
+    aspect-ratio: 100 / 12;
+  }
+}
